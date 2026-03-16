@@ -1,0 +1,8 @@
+services:
+  node-app:
+    container_name: container-node-app22
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./.env
+      

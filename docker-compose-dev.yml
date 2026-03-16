@@ -1,0 +1,13 @@
+services:
+  node-app:
+    build: 
+     context: .
+     target: development
+    #  args:
+    #   - NODE_ENV=development
+    volumes:
+      - ./:/app
+    environment:
+      - NODE_ENV=development
+    # command: npm run dev
+            
